@@ -1,48 +1,18 @@
-# Rudy Martinez
+# rudymartinezai
 
-**Defense AI · Autonomous Systems · Author**
+I build open-source tools for Kubernetes security and AI coding workflows. These are the projects I would start with.
 
-> *At the intersection of artificial intelligence and national security.*
+## Pick a project
 
-30 years shaping technology at the edge of what's possible — from classified Navy SIPRNET and NIPRNET communications to directing IT for autonomous systems redefining modern warfare. Published author on AI. Doctoral researcher in AI governance.
+| What you want to do | Where to start |
+| --- | --- |
+| Review a Kubernetes namespace and export the findings | [KlusterShield](https://github.com/rudymartinezai/klustershield) · [Sample report](https://github.com/rudymartinezai/klustershield/blob/main/docs/images/baseline-report.png) |
+| Keep Claude instructions consistent across projects | [Claudeverse](https://github.com/rudymartinezai/claudeverse) · TypeScript CLI |
+| See how a firewall rule handles simulated packets | [Iron Mind](https://github.com/rudymartinezai/iron-mind) · Rust sandbox |
+| Explore agent memory, protocols and runtimes | [Awesome Agent Cortex](https://github.com/rudymartinezai/awesome-agent-cortex) · Community directory fork |
 
----
+## Tools for AI coding sessions
 
-## Career Arc
+I also work on [CodeBloodedAI](https://github.com/codebloodedai). Try [Claude Codestart](https://github.com/codebloodedai/claude-codestart) to open a session with current notes, [Claude Cortex](https://github.com/codebloodedai/claude-cortex) to search past decisions, or [ACP Relay](https://github.com/codebloodedai/acp-relay) to preview a handoff between agents.
 
-| Role | Company | Period |
-|---|---|---|
-| Head of Cybersecurity & IT | Undisclosed Defense Venture | 2025 |
-| Director of IT | Shield AI | 2023 – 2025 |
-| Director of Corporate IT | APCT | 2021 – 2023 |
-| Senior Manager, Information Systems | Visa | 2015 – 2021 |
-| Manager, Application Management | Dell | 2004 – 2014 |
-| IT1 — Information Systems Technician | US Navy | 1994 – 2004 |
-
----
-
-## By the numbers
-
-- **30 years** leading technology
-- **$15T+** in network transactions secured (Visa)
-- **700-person** org led (Shield AI)
-- **1** co-authored book on AI
-
----
-
-## Open Source
-
-| Project | Description |
-|---|---|
-| [KlusterShield](https://github.com/rudymartinezai/klustershield) | NIST SP 800-218 compliance automation for Kubernetes — air-gapped and on-premises |
-| [Iron Mind](https://github.com/rudymartinezai/iron-mind) | Rust-based firewall framework with blockchain-backed verification |
-| [Claudeverse](https://github.com/rudymartinezai/claudeverse) | One config. Every Claude interface. Connected. |
-
----
-
-## Connect
-
-- Website: [rudymartinez.ai](https://rudymartinez.ai)
-- LinkedIn: [in/rudymartinezai](https://linkedin.com/in/rudymartinezai)
-- Email: rudy@rudymartinez.ai
-- Location: San Antonio, TX
+For questions or ideas, use the relevant project's issue tracker and include a minimal example with private details removed.
